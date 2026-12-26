@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZooVpn — Your Internet</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: white;
+}
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #1d2940;
+}
+.logo {
+  color: #43a5ff;
+  font-size: 27px;
+  font-weight: 800;
+}
+nav a {
+  color: #b7c5d9;
+  text-decoration: none;
+  margin-left: 18px;
+}
+main {
+  max-width: 950px;
+  margin: auto;
+  padding: 90px 22px;
+  text-align: center;
+}
+.tag {
+  color: #43a5ff;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+h1 {
+  font-size: clamp(42px, 9vw, 72px);
+  margin: 22px 0;
+}
+h1 span { color: #43a5ff; }
+.description {
+  color: #aab8cd;
+  line-height: 1.7;
+  max-width: 570px;
+  margin: auto;
+}
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 28px;
+  border-radius: 10px;
+  background: #2189ef;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 16px;
+  margin-top: 65px;
+  text-align: left;
+}
+.card {
+  padding: 24px;
+  background: #111c30;
+  border: 1px solid #243653;
+  border-radius: 15px;
+}
+.card p { color: #aab8cd; line-height: 1.6; }
+.status {
+  margin-top: 30px;
+  color: #ffc96b;
+  font-size: 13px;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #71819a;
+  border-top: 1px solid #1d2940;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">ZooVpn 🦁</div>
+  <nav><a href="#about">О проекте</a></nav>
+</header>
+
+<main>
+  <div class="tag">YOUR INTERNET. YOUR FREEDOM.</div>
+  <h1>Welcome to <span>ZooVpn</span></h1>
+  <p class="description">
+    ZooVpn — проект защищённого интернет-соединения.
+    Наша цель — создать удобный VPN-сервис
+    с простым подключением для пользователей.
+  </p>
+
+  <a class="button" href="#about">Узнать больше</a>
+
+  <div class="status">
+    ● Проект находится в разработке
+  </div>
+
+  <section class="cards" id="about">
+    <div class="card">
+      <h3>🔐 Безопасность</h3>
+      <p>Отдельные настройки доступа для пользователей.</p>
+    </div>
+    <div class="card">
+      <h3>🌍 Связь</h3>
+      <p>Планируется серверная инфраструктура в Германии.</p>
+    </div>
+    <div class="card">
+      <h3>📱 Устройства</h3>
+      <p>Планируется поддержка Android и других устройств.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 ZooVpn. Independent project.
+</footer>
+</body>
+</html>
